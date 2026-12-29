@@ -1,0 +1,5 @@
+seen = set()
+seen.add(5)
+seen.add(5)
+print(seen)
+print(5 in seen)
